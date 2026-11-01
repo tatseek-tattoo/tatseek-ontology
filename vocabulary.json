@@ -1,0 +1,2030 @@
+{
+  "format_version": "1.0",
+  "snapshot_date": "2026-11-02",
+  "source_url": "https://tatseek.com/api/v1/vocabulary",
+  "definitions_url": "https://tatseek.com/taxonomy/",
+  "source_generated": "2026-11-01T20:29:02+00:00",
+  "note": "Derived portable reference vocabulary, not the raw API response. Codes retain their published spelling. Counts, geographic listings and body-map advice are excluded.",
+  "new_codes_without_photos": {
+    "subject": [
+      "semicolon"
+    ]
+  },
+  "axes": {
+    "style": [
+      {
+        "slug": "abstract",
+        "name": "Abstract",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=abstract"
+      },
+      {
+        "slug": "anime",
+        "name": "Anime / Manga",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=anime"
+      },
+      {
+        "slug": "biomechanical",
+        "name": "Biomechanical",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=biomechanical"
+      },
+      {
+        "slug": "blackwork",
+        "name": "Blackwork",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=blackwork"
+      },
+      {
+        "slug": "chicano",
+        "name": "Chicano",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=chicano"
+      },
+      {
+        "slug": "fine-line",
+        "name": "Fine Line",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=fine-line"
+      },
+      {
+        "slug": "geometric",
+        "name": "Geometric",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=geometric"
+      },
+      {
+        "slug": "illustrative",
+        "name": "Illustrative",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=illustrative"
+      },
+      {
+        "slug": "japanese",
+        "name": "Japanese (Irezumi)",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=japanese"
+      },
+      {
+        "slug": "lettering",
+        "name": "Lettering",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=lettering"
+      },
+      {
+        "slug": "minimalism",
+        "name": "Minimalism",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=minimalism"
+      },
+      {
+        "slug": "neo-traditional",
+        "name": "Neo-Traditional",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=neo-traditional"
+      },
+      {
+        "slug": "new-school",
+        "name": "New School",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=new-school"
+      },
+      {
+        "slug": "oriental",
+        "name": "Oriental",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=oriental"
+      },
+      {
+        "slug": "ornamental",
+        "name": "Ornamental",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=ornamental"
+      },
+      {
+        "slug": "realism",
+        "name": "Realism",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=realism"
+      },
+      {
+        "slug": "surrealism",
+        "name": "Surrealism",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=surrealism"
+      },
+      {
+        "slug": "traditional",
+        "name": "Traditional (Old School)",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=traditional"
+      },
+      {
+        "slug": "trash-polka",
+        "name": "Trash Polka",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=trash-polka"
+      },
+      {
+        "slug": "tribal",
+        "name": "Tribal",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=tribal"
+      },
+      {
+        "slug": "watercolor",
+        "name": "Watercolor",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?style=watercolor"
+      }
+    ],
+    "subject": [
+      {
+        "slug": "airplane",
+        "name": "Airplane",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=airplane"
+      },
+      {
+        "slug": "alligator",
+        "name": "Alligator & Crocodile",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=alligator"
+      },
+      {
+        "slug": "anatomy",
+        "name": "Anatomy",
+        "parent": "people",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=anatomy"
+      },
+      {
+        "slug": "anchor",
+        "name": "Anchor",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=anchor"
+      },
+      {
+        "slug": "angel",
+        "name": "Angel",
+        "parent": "mythology",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=angel"
+      },
+      {
+        "slug": "animals",
+        "name": "Animals",
+        "parent": null,
+        "kind": "group",
+        "group": true,
+        "children": [
+          "alligator",
+          "ape",
+          "bat",
+          "bear",
+          "bee",
+          "bird",
+          "bison",
+          "butterfly",
+          "cat",
+          "crab",
+          "deer",
+          "dog",
+          "dragonfly",
+          "eagle",
+          "elephant",
+          "fish",
+          "fox",
+          "frog",
+          "goat",
+          "horse",
+          "hummingbird",
+          "insect",
+          "koi",
+          "lion",
+          "lizard",
+          "moth",
+          "octopus",
+          "owl",
+          "panther",
+          "rabbit",
+          "raccoon",
+          "rat",
+          "scorpion",
+          "snake",
+          "spider",
+          "tiger",
+          "turtle",
+          "whale",
+          "wolf"
+        ],
+        "note": "A group: as a filter it includes all its child codes. Photos are tagged with the children.",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=animals"
+      },
+      {
+        "slug": "ape",
+        "name": "Ape & Monkey",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=ape"
+      },
+      {
+        "slug": "astronaut",
+        "name": "Astronaut",
+        "parent": "celestial",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=astronaut"
+      },
+      {
+        "slug": "axe",
+        "name": "Axe",
+        "parent": "weapons",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=axe"
+      },
+      {
+        "slug": "bat",
+        "name": "Bat",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=bat"
+      },
+      {
+        "slug": "bear",
+        "name": "Bear",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=bear"
+      },
+      {
+        "slug": "bee",
+        "name": "Bee",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=bee"
+      },
+      {
+        "slug": "bird",
+        "name": "Bird",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=bird"
+      },
+      {
+        "slug": "bison",
+        "name": "Bison & Bull",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=bison"
+      },
+      {
+        "slug": "bow-arrow",
+        "name": "Bow & Arrow",
+        "parent": "weapons",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=bow-arrow"
+      },
+      {
+        "slug": "architecture",
+        "name": "Buildings & Architecture",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=architecture"
+      },
+      {
+        "slug": "butterfly",
+        "name": "Butterfly",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=butterfly"
+      },
+      {
+        "slug": "cactus",
+        "name": "Cactus & Desert",
+        "parent": "nature",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=cactus"
+      },
+      {
+        "slug": "candle",
+        "name": "Candle",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=candle"
+      },
+      {
+        "slug": "car",
+        "name": "Car",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=car"
+      },
+      {
+        "slug": "cat",
+        "name": "Cat",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=cat"
+      },
+      {
+        "slug": "celestial",
+        "name": "Celestial",
+        "parent": null,
+        "kind": "group",
+        "group": true,
+        "children": [
+          "astronaut",
+          "moon",
+          "planet",
+          "stars",
+          "sun"
+        ],
+        "note": "A group: as a filter it includes all its child codes. Photos are tagged with the children.",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=celestial"
+      },
+      {
+        "slug": "chain",
+        "name": "Chain",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=chain"
+      },
+      {
+        "slug": "cherry-blossom",
+        "name": "Cherry Blossom",
+        "parent": "nature",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=cherry-blossom"
+      },
+      {
+        "slug": "circle",
+        "name": "Circle",
+        "parent": "pattern",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=circle"
+      },
+      {
+        "slug": "clock",
+        "name": "Clock & Hourglass",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=clock"
+      },
+      {
+        "slug": "cloud",
+        "name": "Clouds & Smoke",
+        "parent": "nature",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=cloud"
+      },
+      {
+        "slug": "comics",
+        "name": "Comics & Anime Characters",
+        "parent": "culture",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=comics"
+      },
+      {
+        "slug": "compass",
+        "name": "Compass",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=compass"
+      },
+      {
+        "slug": "crab",
+        "name": "Crab",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=crab"
+      },
+      {
+        "slug": "cross",
+        "name": "Cross",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=cross"
+      },
+      {
+        "slug": "crown",
+        "name": "Crown",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=crown"
+      },
+      {
+        "slug": "heritage",
+        "name": "Cultural Motifs",
+        "parent": null,
+        "kind": "group",
+        "group": true,
+        "children": [
+          "polynesian-maori",
+          "viking-norse"
+        ],
+        "note": "A group: as a filter it includes all its child codes. Photos are tagged with the children.",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=heritage"
+      },
+      {
+        "slug": "dagger",
+        "name": "Dagger & Knife",
+        "parent": "weapons",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=dagger"
+      },
+      {
+        "slug": "deer",
+        "name": "Deer & Stag",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=deer"
+      },
+      {
+        "slug": "god-figure",
+        "name": "Deity Figure",
+        "parent": "mythology",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=god-figure"
+      },
+      {
+        "slug": "demon",
+        "name": "Demon",
+        "parent": "mythology",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=demon"
+      },
+      {
+        "slug": "dice",
+        "name": "Dice",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=dice"
+      },
+      {
+        "slug": "dog",
+        "name": "Dog",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=dog"
+      },
+      {
+        "slug": "dragon",
+        "name": "Dragon",
+        "parent": "mythology",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=dragon"
+      },
+      {
+        "slug": "dragonfly",
+        "name": "Dragonfly",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=dragonfly"
+      },
+      {
+        "slug": "eagle",
+        "name": "Eagle",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=eagle"
+      },
+      {
+        "slug": "elephant",
+        "name": "Elephant",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=elephant"
+      },
+      {
+        "slug": "eye",
+        "name": "Eye",
+        "parent": "people",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=eye"
+      },
+      {
+        "slug": "feather",
+        "name": "Feather",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=feather"
+      },
+      {
+        "slug": "woman",
+        "name": "Female Figure",
+        "parent": "people",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=woman"
+      },
+      {
+        "slug": "film-tv",
+        "name": "Film & TV",
+        "parent": "culture",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=film-tv"
+      },
+      {
+        "slug": "fire",
+        "name": "Fire & Flames",
+        "parent": "nature",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=fire"
+      },
+      {
+        "slug": "firearm",
+        "name": "Firearm",
+        "parent": "weapons",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=firearm"
+      },
+      {
+        "slug": "fish",
+        "name": "Fish",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=fish"
+      },
+      {
+        "slug": "flower",
+        "name": "Flower",
+        "parent": "nature",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=flower"
+      },
+      {
+        "slug": "food",
+        "name": "Food & Drink",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=food"
+      },
+      {
+        "slug": "fox",
+        "name": "Fox",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=fox"
+      },
+      {
+        "slug": "frog",
+        "name": "Frog",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=frog"
+      },
+      {
+        "slug": "fruit",
+        "name": "Fruit & Berries",
+        "parent": "nature",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=fruit"
+      },
+      {
+        "slug": "gargoyle",
+        "name": "Gargoyle",
+        "parent": "mythology",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=gargoyle"
+      },
+      {
+        "slug": "gemstone",
+        "name": "Gem & Diamond",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=gemstone"
+      },
+      {
+        "slug": "ghost",
+        "name": "Ghost",
+        "parent": "mythology",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=ghost"
+      },
+      {
+        "slug": "goat",
+        "name": "Goat & Ram",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=goat"
+      },
+      {
+        "slug": "grim-reaper",
+        "name": "Grim Reaper",
+        "parent": "mythology",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=grim-reaper"
+      },
+      {
+        "slug": "halo",
+        "name": "Halo",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=halo"
+      },
+      {
+        "slug": "hands",
+        "name": "Hands",
+        "parent": "people",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=hands"
+      },
+      {
+        "slug": "heart",
+        "name": "Heart",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=heart"
+      },
+      {
+        "slug": "hexagon",
+        "name": "Hexagon",
+        "parent": "pattern",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=hexagon"
+      },
+      {
+        "slug": "horns",
+        "name": "Horns",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=horns"
+      },
+      {
+        "slug": "horse",
+        "name": "Horse",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=horse"
+      },
+      {
+        "slug": "hummingbird",
+        "name": "Hummingbird",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=hummingbird"
+      },
+      {
+        "slug": "infinity",
+        "name": "Infinity",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=infinity"
+      },
+      {
+        "slug": "insect",
+        "name": "Insect",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=insect"
+      },
+      {
+        "slug": "koi",
+        "name": "Koi Fish",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=koi"
+      },
+      {
+        "slug": "landscape",
+        "name": "Landscape",
+        "parent": "nature",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=landscape"
+      },
+      {
+        "slug": "leaf",
+        "name": "Leaves & Branches",
+        "parent": "nature",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=leaf"
+      },
+      {
+        "slug": "lighthouse",
+        "name": "Lighthouse",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=lighthouse"
+      },
+      {
+        "slug": "lightning",
+        "name": "Lightning",
+        "parent": "nature",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=lightning"
+      },
+      {
+        "slug": "lion",
+        "name": "Lion",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=lion"
+      },
+      {
+        "slug": "lizard",
+        "name": "Lizard & Gecko",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=lizard"
+      },
+      {
+        "slug": "logo",
+        "name": "Logo & Emblem",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=logo"
+      },
+      {
+        "slug": "lotus",
+        "name": "Lotus",
+        "parent": "nature",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=lotus"
+      },
+      {
+        "slug": "man",
+        "name": "Male Figure",
+        "parent": "people",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=man"
+      },
+      {
+        "slug": "mandala",
+        "name": "Mandala",
+        "parent": "pattern",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=mandala"
+      },
+      {
+        "slug": "mask",
+        "name": "Mask",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=mask"
+      },
+      {
+        "slug": "medusa",
+        "name": "Medusa",
+        "parent": "mythology",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=medusa"
+      },
+      {
+        "slug": "mermaid",
+        "name": "Mermaid",
+        "parent": "mythology",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=mermaid"
+      },
+      {
+        "slug": "moon",
+        "name": "Moon",
+        "parent": "celestial",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=moon"
+      },
+      {
+        "slug": "moth",
+        "name": "Moth",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=moth"
+      },
+      {
+        "slug": "mountain",
+        "name": "Mountains",
+        "parent": "nature",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=mountain"
+      },
+      {
+        "slug": "mushroom",
+        "name": "Mushroom",
+        "parent": "nature",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=mushroom"
+      },
+      {
+        "slug": "music",
+        "name": "Music & Instruments",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=music"
+      },
+      {
+        "slug": "mythology",
+        "name": "Mythology & Folklore",
+        "parent": null,
+        "kind": "group",
+        "group": true,
+        "children": [
+          "angel",
+          "god-figure",
+          "demon",
+          "dragon",
+          "gargoyle",
+          "ghost",
+          "grim-reaper",
+          "medusa",
+          "mermaid",
+          "phoenix",
+          "unicorn",
+          "valkyrie",
+          "vampire",
+          "wizard"
+        ],
+        "note": "A group: as a filter it includes all its child codes. Photos are tagged with the children.",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=mythology"
+      },
+      {
+        "slug": "name-date",
+        "name": "Name or Date",
+        "parent": "text",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=name-date"
+      },
+      {
+        "slug": "nature",
+        "name": "Nature & Plants",
+        "parent": null,
+        "kind": "group",
+        "group": true,
+        "children": [
+          "cactus",
+          "cherry-blossom",
+          "cloud",
+          "fire",
+          "flower",
+          "fruit",
+          "landscape",
+          "leaf",
+          "lightning",
+          "lotus",
+          "mountain",
+          "mushroom",
+          "ocean",
+          "palm-tree",
+          "peony",
+          "rose",
+          "sunflower",
+          "tree"
+        ],
+        "note": "A group: as a filter it includes all its child codes. Photos are tagged with the children.",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=nature"
+      },
+      {
+        "slug": "script",
+        "name": "Non-Latin Script",
+        "parent": "text",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=script"
+      },
+      {
+        "slug": "ocean",
+        "name": "Ocean & Waves",
+        "parent": "nature",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=ocean"
+      },
+      {
+        "slug": "octopus",
+        "name": "Octopus & Squid",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=octopus"
+      },
+      {
+        "slug": "ornament",
+        "name": "Ornament",
+        "parent": "pattern",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=ornament"
+      },
+      {
+        "slug": "weapon",
+        "name": "Other Weapons",
+        "parent": "weapons",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=weapon"
+      },
+      {
+        "slug": "owl",
+        "name": "Owl",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=owl"
+      },
+      {
+        "slug": "palm-tree",
+        "name": "Palm Tree",
+        "parent": "nature",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=palm-tree"
+      },
+      {
+        "slug": "panther",
+        "name": "Panther & Leopard",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=panther"
+      },
+      {
+        "slug": "pattern",
+        "name": "Pattern & Ornament",
+        "parent": null,
+        "kind": "group",
+        "group": true,
+        "children": [
+          "circle",
+          "hexagon",
+          "mandala",
+          "ornament",
+          "sacred-geo",
+          "spiral",
+          "square",
+          "triangle"
+        ],
+        "note": "A group: as a filter it includes all its child codes. Photos are tagged with the children.",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=pattern"
+      },
+      {
+        "slug": "paw-print",
+        "name": "Paw Print",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=paw-print"
+      },
+      {
+        "slug": "peony",
+        "name": "Peony",
+        "parent": "nature",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=peony"
+      },
+      {
+        "slug": "people",
+        "name": "People",
+        "parent": null,
+        "kind": "group",
+        "group": true,
+        "children": [
+          "anatomy",
+          "eye",
+          "woman",
+          "hands",
+          "man",
+          "pin-up",
+          "portrait"
+        ],
+        "note": "A group: as a filter it includes all its child codes. Photos are tagged with the children.",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=people"
+      },
+      {
+        "slug": "phoenix",
+        "name": "Phoenix",
+        "parent": "mythology",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=phoenix"
+      },
+      {
+        "slug": "pin-up",
+        "name": "Pin-up",
+        "parent": "people",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=pin-up"
+      },
+      {
+        "slug": "planet",
+        "name": "Planets & Space",
+        "parent": "celestial",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=planet"
+      },
+      {
+        "slug": "playing-cards",
+        "name": "Playing Cards",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=playing-cards"
+      },
+      {
+        "slug": "polynesian-maori",
+        "name": "Polynesian & Maori",
+        "parent": "heritage",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=polynesian-maori"
+      },
+      {
+        "slug": "culture",
+        "name": "Pop Culture",
+        "parent": null,
+        "kind": "group",
+        "group": true,
+        "children": [
+          "comics",
+          "film-tv",
+          "game"
+        ],
+        "note": "A group: as a filter it includes all its child codes. Photos are tagged with the children.",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=culture"
+      },
+      {
+        "slug": "portrait",
+        "name": "Portrait",
+        "parent": "people",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=portrait"
+      },
+      {
+        "slug": "quote",
+        "name": "Quote",
+        "parent": "text",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=quote"
+      },
+      {
+        "slug": "rabbit",
+        "name": "Rabbit",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=rabbit"
+      },
+      {
+        "slug": "raccoon",
+        "name": "Raccoon",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=raccoon"
+      },
+      {
+        "slug": "rat",
+        "name": "Rat & Mouse",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=rat"
+      },
+      {
+        "slug": "rosary",
+        "name": "Rosary",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=rosary"
+      },
+      {
+        "slug": "rose",
+        "name": "Rose",
+        "parent": "nature",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=rose"
+      },
+      {
+        "slug": "sacred-geo",
+        "name": "Sacred Geometry",
+        "parent": "pattern",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=sacred-geo"
+      },
+      {
+        "slug": "scorpion",
+        "name": "Scorpion",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=scorpion"
+      },
+      {
+        "slug": "ship",
+        "name": "Ship",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=ship"
+      },
+      {
+        "slug": "skeleton",
+        "name": "Skeleton",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=skeleton"
+      },
+      {
+        "slug": "skull",
+        "name": "Skull",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=skull"
+      },
+      {
+        "slug": "snake",
+        "name": "Snake",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=snake"
+      },
+      {
+        "slug": "spider",
+        "name": "Spider",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=spider"
+      },
+      {
+        "slug": "spider-web",
+        "name": "Spider Web",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=spider-web"
+      },
+      {
+        "slug": "spiral",
+        "name": "Spiral",
+        "parent": "pattern",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=spiral"
+      },
+      {
+        "slug": "square",
+        "name": "Square",
+        "parent": "pattern",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=square"
+      },
+      {
+        "slug": "stars",
+        "name": "Stars",
+        "parent": "celestial",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=stars"
+      },
+      {
+        "slug": "sun",
+        "name": "Sun",
+        "parent": "celestial",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=sun"
+      },
+      {
+        "slug": "sunflower",
+        "name": "Sunflower",
+        "parent": "nature",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=sunflower"
+      },
+      {
+        "slug": "sword",
+        "name": "Sword & Katana",
+        "parent": "weapons",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=sword"
+      },
+      {
+        "slug": "symbols",
+        "name": "Symbols & Objects",
+        "parent": null,
+        "kind": "group",
+        "group": true,
+        "children": [
+          "airplane",
+          "anchor",
+          "architecture",
+          "candle",
+          "car",
+          "chain",
+          "clock",
+          "compass",
+          "cross",
+          "crown",
+          "dice",
+          "feather",
+          "food",
+          "gemstone",
+          "halo",
+          "heart",
+          "horns",
+          "infinity",
+          "lighthouse",
+          "logo",
+          "mask",
+          "music",
+          "paw-print",
+          "playing-cards",
+          "rosary",
+          "semicolon",
+          "ship",
+          "skeleton",
+          "skull",
+          "spider-web",
+          "snake-charm",
+          "train",
+          "wings"
+        ],
+        "note": "A group: as a filter it includes all its child codes. Photos are tagged with the children.",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=symbols"
+      },
+      {
+        "slug": "snake-charm",
+        "name": "Talisman & Amulet",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=snake-charm"
+      },
+      {
+        "slug": "text",
+        "name": "Text & Script",
+        "parent": null,
+        "kind": "group",
+        "group": true,
+        "children": [
+          "name-date",
+          "script",
+          "quote"
+        ],
+        "note": "A group: as a filter it includes all its child codes. Photos are tagged with the children.",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=text"
+      },
+      {
+        "slug": "tiger",
+        "name": "Tiger",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=tiger"
+      },
+      {
+        "slug": "train",
+        "name": "Train",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=train"
+      },
+      {
+        "slug": "tree",
+        "name": "Tree",
+        "parent": "nature",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=tree"
+      },
+      {
+        "slug": "triangle",
+        "name": "Triangle",
+        "parent": "pattern",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=triangle"
+      },
+      {
+        "slug": "turtle",
+        "name": "Turtle",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=turtle"
+      },
+      {
+        "slug": "unicorn",
+        "name": "Unicorn",
+        "parent": "mythology",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=unicorn"
+      },
+      {
+        "slug": "valkyrie",
+        "name": "Valkyrie",
+        "parent": "mythology",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=valkyrie"
+      },
+      {
+        "slug": "vampire",
+        "name": "Vampire",
+        "parent": "mythology",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=vampire"
+      },
+      {
+        "slug": "game",
+        "name": "Video Games",
+        "parent": "culture",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=game"
+      },
+      {
+        "slug": "viking-norse",
+        "name": "Viking & Norse",
+        "parent": "heritage",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=viking-norse"
+      },
+      {
+        "slug": "weapons",
+        "name": "Weapons",
+        "parent": null,
+        "kind": "group",
+        "group": true,
+        "children": [
+          "axe",
+          "bow-arrow",
+          "dagger",
+          "firearm",
+          "weapon",
+          "sword"
+        ],
+        "note": "A group: as a filter it includes all its child codes. Photos are tagged with the children.",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=weapons"
+      },
+      {
+        "slug": "whale",
+        "name": "Whale & Dolphin",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=whale"
+      },
+      {
+        "slug": "wings",
+        "name": "Wings",
+        "parent": "symbols",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=wings"
+      },
+      {
+        "slug": "wizard",
+        "name": "Wizard",
+        "parent": "mythology",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=wizard"
+      },
+      {
+        "slug": "wolf",
+        "name": "Wolf",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=wolf"
+      },
+      {
+        "slug": "semicolon",
+        "name": "Semicolon",
+        "parent": "symbols"
+      }
+    ],
+    "placement": [
+      {
+        "slug": "ankle",
+        "name": "Ankle & Foot",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=ankle"
+      },
+      {
+        "slug": "back",
+        "name": "Back",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=back"
+      },
+      {
+        "slug": "behind-ear",
+        "name": "Behind the Ear",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=behind-ear"
+      },
+      {
+        "slug": "calf",
+        "name": "Calf",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=calf"
+      },
+      {
+        "slug": "chest",
+        "name": "Chest",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=chest"
+      },
+      {
+        "slug": "collarbone",
+        "name": "Collarbone",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=collarbone"
+      },
+      {
+        "slug": "finger",
+        "name": "Finger",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=finger"
+      },
+      {
+        "slug": "foot",
+        "name": "Foot",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=foot"
+      },
+      {
+        "slug": "forearm",
+        "name": "Forearm",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=forearm"
+      },
+      {
+        "slug": "full-sleeve",
+        "name": "Full Sleeve",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=full-sleeve"
+      },
+      {
+        "slug": "hand",
+        "name": "Hand",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=hand"
+      },
+      {
+        "slug": "head-face",
+        "name": "Head & Face",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=head-face"
+      },
+      {
+        "slug": "hip",
+        "name": "Hip",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=hip"
+      },
+      {
+        "slug": "knee",
+        "name": "Knee",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=knee"
+      },
+      {
+        "slug": "neck",
+        "name": "Neck",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=neck"
+      },
+      {
+        "slug": "ribs",
+        "name": "Ribs & Side",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=ribs"
+      },
+      {
+        "slug": "shoulder",
+        "name": "Shoulder",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=shoulder"
+      },
+      {
+        "slug": "spine",
+        "name": "Spine",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=spine"
+      },
+      {
+        "slug": "sternum",
+        "name": "Sternum",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=sternum"
+      },
+      {
+        "slug": "stomach",
+        "name": "Stomach",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=stomach"
+      },
+      {
+        "slug": "thigh",
+        "name": "Thigh",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=thigh"
+      },
+      {
+        "slug": "upper-arm",
+        "name": "Upper Arm",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=upper-arm"
+      },
+      {
+        "slug": "wrist",
+        "name": "Wrist",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=wrist"
+      }
+    ],
+    "color": [
+      {
+        "slug": "black-and-grey",
+        "name": "Black & Grey",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?color=black-and-grey"
+      },
+      {
+        "slug": "black-and-color",
+        "name": "Black with Color Accents",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?color=black-and-color"
+      },
+      {
+        "slug": "color",
+        "name": "Color",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?color=color"
+      }
+    ],
+    "technique": [
+      {
+        "slug": "dotwork",
+        "name": "Dotwork",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?technique=dotwork"
+      },
+      {
+        "slug": "engraving",
+        "name": "Engraving / Etching",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?technique=engraving"
+      },
+      {
+        "slug": "hand-poked",
+        "name": "Hand-Poked",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?technique=hand-poked"
+      },
+      {
+        "slug": "linework",
+        "name": "Linework",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?technique=linework"
+      },
+      {
+        "slug": "micro-realism",
+        "name": "Micro-Realism",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?technique=micro-realism"
+      },
+      {
+        "slug": "negative-space",
+        "name": "Negative Space",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?technique=negative-space"
+      },
+      {
+        "slug": "single-line",
+        "name": "Single Line",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?technique=single-line"
+      },
+      {
+        "slug": "single-needle",
+        "name": "Single Needle",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?technique=single-needle"
+      },
+      {
+        "slug": "stipple",
+        "name": "Stippling",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?technique=stipple"
+      },
+      {
+        "slug": "whip-shading",
+        "name": "Whip Shading",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?technique=whip-shading"
+      }
+    ],
+    "mood": [
+      {
+        "slug": "cute",
+        "name": "Cute",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?mood=cute"
+      },
+      {
+        "slug": "dark",
+        "name": "Dark",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?mood=dark"
+      },
+      {
+        "slug": "fierce",
+        "name": "Fierce",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?mood=fierce"
+      },
+      {
+        "slug": "funny",
+        "name": "Funny",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?mood=funny"
+      },
+      {
+        "slug": "melancholic",
+        "name": "Melancholic",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?mood=melancholic"
+      },
+      {
+        "slug": "peaceful",
+        "name": "Peaceful",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?mood=peaceful"
+      },
+      {
+        "slug": "romantic",
+        "name": "Romantic",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?mood=romantic"
+      },
+      {
+        "slug": "spiritual",
+        "name": "Spiritual",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?mood=spiritual"
+      },
+      {
+        "slug": "delicate",
+        "name": "Tender",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?mood=delicate"
+      }
+    ],
+    "size": [
+      {
+        "slug": "small",
+        "name": "Small (up to 10cm)"
+      },
+      {
+        "slug": "medium",
+        "name": "Medium (10-20cm)"
+      },
+      {
+        "slug": "large",
+        "name": "Large (20-30cm)"
+      },
+      {
+        "slug": "sleeve",
+        "name": "Very large (30+ cm)"
+      }
+    ],
+    "detail": [
+      {
+        "slug": "simple",
+        "name": "Simple"
+      },
+      {
+        "slug": "medium",
+        "name": "Medium"
+      },
+      {
+        "slug": "complex",
+        "name": "Complex"
+      }
+    ],
+    "ink": [
+      {
+        "slug": "red",
+        "name": "Red",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?ink=red"
+      },
+      {
+        "slug": "orange",
+        "name": "Orange",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?ink=orange"
+      },
+      {
+        "slug": "yellow",
+        "name": "Yellow",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?ink=yellow"
+      },
+      {
+        "slug": "green",
+        "name": "Green",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?ink=green"
+      },
+      {
+        "slug": "blue",
+        "name": "Blue",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?ink=blue"
+      },
+      {
+        "slug": "purple",
+        "name": "Purple",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?ink=purple"
+      },
+      {
+        "slug": "pink",
+        "name": "Pink",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?ink=pink"
+      },
+      {
+        "slug": "brown",
+        "name": "Brown",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?ink=brown"
+      },
+      {
+        "slug": "white",
+        "name": "White",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?ink=white"
+      }
+    ],
+    "structure": [
+      {
+        "slug": "solid",
+        "name": "Solid",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?structure=solid"
+      },
+      {
+        "slug": "shaded",
+        "name": "Shaded",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?structure=shaded"
+      },
+      {
+        "slug": "line",
+        "name": "Line work",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?structure=line"
+      },
+      {
+        "slug": "lettering",
+        "name": "Lettering",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?structure=lettering"
+      },
+      {
+        "slug": "scattered",
+        "name": "Scattered pieces",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?structure=scattered"
+      }
+    ],
+    "coverage": [
+      {
+        "slug": "band",
+        "name": "Band",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?coverage=band"
+      },
+      {
+        "slug": "spine_piece",
+        "name": "Spine piece",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?coverage=spine_piece"
+      },
+      {
+        "slug": "half_sleeve",
+        "name": "Half sleeve",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?coverage=half_sleeve"
+      },
+      {
+        "slug": "full_sleeve",
+        "name": "Full sleeve",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?coverage=full_sleeve"
+      },
+      {
+        "slug": "back_piece",
+        "name": "Back piece",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?coverage=back_piece"
+      },
+      {
+        "slug": "chest_piece",
+        "name": "Chest piece",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?coverage=chest_piece"
+      },
+      {
+        "slug": "patchwork",
+        "name": "Patchwork",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?coverage=patchwork"
+      },
+      {
+        "slug": "full_body",
+        "name": "Full body",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?coverage=full_body"
+      }
+    ],
+    "look": [
+      {
+        "slug": "very_delicate",
+        "name": "Very delicate",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?look=very_delicate"
+      },
+      {
+        "slug": "delicate",
+        "name": "Delicate",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?look=delicate"
+      },
+      {
+        "slug": "medium",
+        "name": "Medium",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?look=medium"
+      },
+      {
+        "slug": "heavy",
+        "name": "Heavy",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?look=heavy"
+      },
+      {
+        "slug": "very_heavy",
+        "name": "Very heavy",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?look=very_heavy"
+      }
+    ],
+    "density": [
+      {
+        "slug": "minimal",
+        "name": "Minimal",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?density=minimal"
+      },
+      {
+        "slug": "sparse",
+        "name": "Sparse",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?density=sparse"
+      },
+      {
+        "slug": "moderate",
+        "name": "Moderate",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?density=moderate"
+      },
+      {
+        "slug": "dense",
+        "name": "Dense",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?density=dense"
+      },
+      {
+        "slug": "very_dense",
+        "name": "Very dense",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?density=very_dense"
+      }
+    ],
+    "colourful": [
+      {
+        "slug": "none",
+        "name": "Black & grey",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?colourful=none"
+      },
+      {
+        "slug": "accents",
+        "name": "Colour accents",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?colourful=accents"
+      },
+      {
+        "slug": "partial",
+        "name": "Part colour",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?colourful=partial"
+      },
+      {
+        "slug": "mostly",
+        "name": "Mostly colour",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?colourful=mostly"
+      },
+      {
+        "slug": "full",
+        "name": "Full colour",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?colourful=full"
+      }
+    ],
+    "realism": [
+      {
+        "slug": "graphic",
+        "name": "Flat graphic",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?realism=graphic"
+      },
+      {
+        "slug": "stylised",
+        "name": "Stylised",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?realism=stylised"
+      },
+      {
+        "slug": "illustrative",
+        "name": "Illustrative",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?realism=illustrative"
+      },
+      {
+        "slug": "realistic",
+        "name": "Realistic",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?realism=realistic"
+      },
+      {
+        "slug": "photoreal",
+        "name": "Photorealistic",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?realism=photoreal"
+      }
+    ],
+    "effect": [
+      {
+        "slug": "sticker",
+        "name": "Sticker",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?effect=sticker"
+      },
+      {
+        "slug": "embroidery",
+        "name": "Embroidery",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?effect=embroidery"
+      },
+      {
+        "slug": "stained_glass",
+        "name": "Stained glass",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?effect=stained_glass"
+      },
+      {
+        "slug": "glitch",
+        "name": "Glitch",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?effect=glitch"
+      }
+    ],
+    "intent": [
+      {
+        "slug": "memorial",
+        "name": "Memorial",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?intent=memorial"
+      },
+      {
+        "slug": "matching",
+        "name": "Matching",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?intent=matching"
+      },
+      {
+        "slug": "memorial_ideas",
+        "name": "Ideas for a memorial tattoo",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?intent=memorial_ideas"
+      }
+    ],
+    "one_sitting": [
+      {
+        "slug": "1",
+        "name": "One sitting",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?one_sitting=1"
+      }
+    ],
+    "lang": [
+      {
+        "slug": "es",
+        "name": "Spanish",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?lang=es"
+      },
+      {
+        "slug": "la",
+        "name": "Latin",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?lang=la"
+      },
+      {
+        "slug": "fr",
+        "name": "French",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?lang=fr"
+      },
+      {
+        "slug": "it",
+        "name": "Italian",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?lang=it"
+      },
+      {
+        "slug": "de",
+        "name": "German",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?lang=de"
+      },
+      {
+        "slug": "pt",
+        "name": "Portuguese",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?lang=pt"
+      },
+      {
+        "slug": "he",
+        "name": "Hebrew",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?lang=he"
+      },
+      {
+        "slug": "ar",
+        "name": "Arabic",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?lang=ar"
+      },
+      {
+        "slug": "el",
+        "name": "Greek",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?lang=el"
+      },
+      {
+        "slug": "ru",
+        "name": "Russian",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?lang=ru"
+      },
+      {
+        "slug": "hi",
+        "name": "Hindi",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?lang=hi"
+      },
+      {
+        "slug": "sa",
+        "name": "Sanskrit",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?lang=sa"
+      },
+      {
+        "slug": "ko",
+        "name": "Korean",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?lang=ko"
+      },
+      {
+        "slug": "zh",
+        "name": "Chinese",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?lang=zh"
+      },
+      {
+        "slug": "ja",
+        "name": "Japanese",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?lang=ja"
+      },
+      {
+        "slug": "en",
+        "name": "English",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?lang=en"
+      }
+    ]
+  }
+}

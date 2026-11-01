@@ -1,0 +1,37 @@
+{
+  "checked_date": "2026-11-02",
+  "checked_timezone": "Asia/Almaty",
+  "source_url": "https://tatseek.com/api/v1/vocabulary",
+  "source_generated": "2026-11-01T20:29:02+00:00",
+  "source_sha256": "181fabf696ca6324378ab3c3d5ffa338c2aaa72e3616808d1d486b5a2764d299",
+  "definitions_url": "https://tatseek.com/taxonomy/",
+  "transformation": [
+    "Keep semantic term codes, display labels, published hierarchy and links",
+    "Include valid subject_new_codes even without matching photos",
+    "Convert scan_axes[].code to slug in the portable export only",
+    "Convert scalar size/detail maps to term arrays",
+    "Exclude usage counts, geographic listings, body-map advice and catalogue records"
+  ],
+  "counts_by_axis": {
+    "style": 21,
+    "subject": 149,
+    "placement": 23,
+    "color": 3,
+    "technique": 10,
+    "mood": 9,
+    "size": 4,
+    "detail": 3,
+    "ink": 9,
+    "structure": 5,
+    "coverage": 8,
+    "look": 5,
+    "density": 5,
+    "colourful": 5,
+    "realism": 5,
+    "effect": 4,
+    "intent": 3,
+    "one_sitting": 1,
+    "lang": 16
+  },
+  "scope": "Published reference vocabulary and concepts; not an image dataset or formal OWL/RDF ontology"
+}
