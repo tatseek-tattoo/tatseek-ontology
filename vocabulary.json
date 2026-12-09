@@ -1,9 +1,9 @@
 {
   "format_version": "1.0",
-  "snapshot_date": "2026-11-02",
+  "snapshot_date": "2026-12-10",
   "source_url": "https://tatseek.com/api/v1/vocabulary",
   "definitions_url": "https://tatseek.com/taxonomy/",
-  "source_generated": "2026-11-01T20:29:02+00:00",
+  "source_generated": "2026-12-09T20:24:27+00:00",
   "note": "Derived portable reference vocabulary, not the raw API response. Codes retain their published spelling. Counts, geographic listings and body-map advice are excluded.",
   "new_codes_without_photos": {
     "subject": [
@@ -209,6 +209,7 @@
           "lizard",
           "moth",
           "octopus",
+          "animal",
           "owl",
           "panther",
           "rabbit",
@@ -359,6 +360,13 @@
         "parent": "nature",
         "kind": "leaf",
         "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=cherry-blossom"
+      },
+      {
+        "slug": "child",
+        "name": "Child & Baby",
+        "parent": "people",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=child"
       },
       {
         "slug": "circle",
@@ -904,6 +912,13 @@
         "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=ornament"
       },
       {
+        "slug": "animal",
+        "name": "Other Animals",
+        "parent": "animals",
+        "kind": "leaf",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?subject=animal"
+      },
+      {
         "slug": "weapon",
         "name": "Other Weapons",
         "parent": "weapons",
@@ -972,6 +987,7 @@
         "group": true,
         "children": [
           "anatomy",
+          "child",
           "eye",
           "woman",
           "hands",
@@ -1400,6 +1416,12 @@
         "name": "Collarbone",
         "parent": null,
         "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=collarbone"
+      },
+      {
+        "slug": "elbow",
+        "name": "Elbow",
+        "parent": null,
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?placement=elbow"
       },
       {
         "slug": "finger",
@@ -1869,6 +1891,11 @@
         "slug": "full",
         "name": "Full colour",
         "url": "https://tatseek.com/for-ai-agents/tattoos/?colourful=full"
+      },
+      {
+        "slug": "one",
+        "name": "One colour",
+        "url": "https://tatseek.com/for-ai-agents/tattoos/?colourful=one"
       }
     ],
     "realism": [

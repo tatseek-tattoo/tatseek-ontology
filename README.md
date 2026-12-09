@@ -37,7 +37,7 @@ Try the vocabulary in the live service:
 ## Portable snapshot, not a replacement API
 
 The JSON is derived from the public `/vocabulary` response checked on
-**2 November 2026**. It retains semantic codes and links, includes valid new
+**10 December 2026** (vocabulary 2.19, 292 terms on 19 axes). It retains semantic codes and links, includes valid new
 subject codes even if no photos are available yet, and omits changing usage
 counts, city directories and body-map advice. Scan-axis `code` becomes `slug` in
 this portable export; it remains `code` in the raw API. Scalar size/detail maps

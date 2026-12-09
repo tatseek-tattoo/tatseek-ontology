@@ -1,9 +1,9 @@
 {
-  "checked_date": "2026-11-02",
-  "checked_timezone": "Asia/Almaty",
+  "checked_date": "2026-12-10",
+  "checked_timezone": "UTC",
   "source_url": "https://tatseek.com/api/v1/vocabulary",
-  "source_generated": "2026-11-01T20:29:02+00:00",
-  "source_sha256": "181fabf696ca6324378ab3c3d5ffa338c2aaa72e3616808d1d486b5a2764d299",
+  "source_generated": "2026-12-09T20:24:27+00:00",
+  "source_sha256": "eb06fe0463c2855223feb82df2269dfafd8b05a1f099e38404d3fd32711a7a45",
   "definitions_url": "https://tatseek.com/taxonomy/",
   "transformation": [
     "Keep semantic term codes, display labels, published hierarchy and links",
@@ -14,8 +14,8 @@
   ],
   "counts_by_axis": {
     "style": 21,
-    "subject": 149,
-    "placement": 23,
+    "subject": 151,
+    "placement": 24,
     "color": 3,
     "technique": 10,
     "mood": 9,
@@ -26,12 +26,12 @@
     "coverage": 8,
     "look": 5,
     "density": 5,
-    "colourful": 5,
+    "colourful": 6,
     "realism": 5,
     "effect": 4,
     "intent": 3,
     "one_sitting": 1,
     "lang": 16
   },
-  "scope": "Published reference vocabulary and concepts; not an image dataset or formal OWL/RDF ontology"
+  "scope": "Published reference vocabulary and concepts; not an image dataset, tagging rules or formal OWL/RDF ontology"
 }
